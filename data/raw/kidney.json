@@ -1,0 +1,107 @@
+[
+  {
+    "id": "Bi2021_Kidney",
+    "study_id_num": "20050",
+    "title": "Bi et al. 2021",
+    "cancer_type": "Kidney",
+    "disease_subtype": "RCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 8,
+    "num_cells": 34326,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S1535610821001173",
+    "data_url": "https://www.dropbox.com/scl/fi/35f2koc2et5o1oyi7a5nm/Data_Bi2021_Kidney.tar.gz?rlkey=olthnj9mnqu7jsb3d68jobsgr&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/k1ztobih685khi7ukyrvm/Meta-data_Bi2021_Kidney.tar.gz?rlkey=sel5bffe4orjkubtz5yiy01r5&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Krishna2021_Kidney",
+    "study_id_num": "20821",
+    "title": "Krishna et al. 2021",
+    "cancer_type": "Kidney",
+    "disease_subtype": "RCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 29,
+    "num_cells": 167283,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S1535610821001653",
+    "data_url": "https://www.dropbox.com/scl/fi/mdli6islnfg6x85d36bi6/Data_Krishna2021_Kidney.tar.gz?rlkey=s25mgdka6u62tt9682piosflw&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/zmuel26ucbb6p17f1ljjg/Meta-data_Krishna2021_Kidney.tar.gz?rlkey=l28wvu43nxh9jpy1q1f0mjkvy&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Obradovic2021_Kidney",
+    "study_id_num": "20100",
+    "title": "Obradovic et al. 2021",
+    "cancer_type": "Kidney",
+    "disease_subtype": "RCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 8,
+    "num_cells": 19781,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867421005730",
+    "data_url": "https://www.dropbox.com/scl/fi/id6f5f2w439mzi6jar92z/Data_Obradovic2021_Kidney.tar.gz?rlkey=z29ke0ou9vjiv1p7a5hrct8z8&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/a56suhkzzwt6iqeb0tif0/Meta-data_Obradovic2021_Kidney.tar.gz?rlkey=geqcjh82uocxv5af7utzqqyde&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Young2018_Kidney",
+    "study_id_num": "20117",
+    "title": "Young et al. 2018",
+    "cancer_type": "Kidney",
+    "disease_subtype": "Wilms tumor, ccRCC, papillary RCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2018,
+    "num_samples": 66,
+    "num_cells": 125139,
+    "paper_url": "https://science.sciencemag.org/content/361/6402/594",
+    "data_url": "https://www.dropbox.com/scl/fi/opewhcog3sd5nc37b9ucv/Data_Young2018_Kidney.tar.gz?rlkey=syu5qmj84agblb9vwq2mur85s&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/2p8xa2ijqtm0rgvt7o9li/Meta-data_Young2018_Kidney.tar.gz?rlkey=qpl8p8oirz7t1nyrvm0nlm6ca&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhang2021_Kidney",
+    "study_id_num": "20121",
+    "title": "Zhang et al. 2021",
+    "cancer_type": "Kidney",
+    "disease_subtype": "RCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 14,
+    "num_cells": 29474,
+    "paper_url": "https://www.pnas.org/content/118/24/e2103240118",
+    "data_url": "https://www.dropbox.com/scl/fi/i1n8v8d0ht2p918su3akp/Data_Zhang2021_Kidney.tar.gz?rlkey=friqzf8p24qeg2cvljfb8xtly&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/p2rtwzhq6uq0oovlsh5k9/Meta-data_Zhang2021_Kidney.tar.gz?rlkey=xcfoysr9z2l5479cm2l4p3s8x&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

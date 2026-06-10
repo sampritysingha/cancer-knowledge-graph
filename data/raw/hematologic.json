@@ -1,0 +1,317 @@
+[
+  {
+    "id": "Caron2020_Hematologic",
+    "study_id_num": "20051",
+    "title": "Caron et al. 2020",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "ALL",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 10,
+    "num_cells": 37320,
+    "paper_url": "https://www.nature.com/articles/s41598-020-64929-x",
+    "data_url": "https://www.dropbox.com/scl/fi/gn9eedqc8jw4ji5ophv2j/Data_Caron2020_Hematologic.tar.gz?rlkey=wvupwtcjfw8o49iiowm2z6ham&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/poz98joetahfvovoqwkh8/Meta-data_Caron2020_Hematologic.tar.gz?rlkey=rmhq761d1xjac9j9vtgkl0bal&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Cohen2021_Hematologic",
+    "study_id_num": "20055",
+    "title": "Cohen et al. 2021",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "Multiple myeloma",
+    "technologies": [
+      "MARS-seq"
+    ],
+    "year": 2021,
+    "num_samples": 74,
+    "num_cells": 39157,
+    "paper_url": "https://www.nature.com/articles/s41591-021-01232-w",
+    "data_url": "https://www.dropbox.com/scl/fi/gkvbe2mq3ra3o3h9q1kxr/Data_Cohen2021_Hematologic.tar.gz?rlkey=ppqa3qzpupdfzpuxs0nrst3uz&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/rmfcewhq99ef4btsitmwm/Meta-data_Cohen2021_Hematologic.tar.gz?rlkey=fb2ibh0ak39q84rj6d6o5t47a&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Gaiti2019_Hematologic",
+    "study_id_num": "20066",
+    "title": "Gaiti et al. 2019",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "CLL",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2019,
+    "num_samples": 8,
+    "num_cells": 720,
+    "paper_url": "https://www.nature.com/articles/s41586-019-1198-z",
+    "data_url": "https://www.dropbox.com/scl/fi/memseaobk0zh72iftl0yp/Data_Gaiti2019_Hematologic.tar.gz?rlkey=04jtbbjzd3fqrqlvueicscz8x&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/urgimrqcyi1vwjj08wj37/Meta-data_Gaiti2019_Hematologic.tar.gz?rlkey=eiogn04kll086c0m0kwjurhje&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Galen2019_Hematologic",
+    "study_id_num": "20067",
+    "title": "Galen et al. 2019",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "AML",
+    "technologies": [
+      "SeqWell"
+    ],
+    "year": 2019,
+    "num_samples": 37,
+    "num_cells": 33392,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867419300947",
+    "data_url": "https://www.dropbox.com/scl/fi/k7emrfdmmtw1gmm5kmv0x/Data_Galen2019_Hematologic.tar.gz?rlkey=cpxknyzv03fjy3c570i1dya7s&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/0quemrqhv1pomgvwhk5ga/Meta-data_Galen2019_Hematologic.tar.gz?rlkey=ovnzrya3dux9nxmux7xyt0wf4&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Gaydosik2019_Hematologic",
+    "study_id_num": "20785",
+    "title": "Gaydosik et al. 2019",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "Cutaneous T cell lymphoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 9,
+    "num_cells": 30497,
+    "paper_url": "https://aacrjournals.org/clincancerres/article/25/14/4443/81646/Single-Cell-Lymphocyte-Heterogeneity-in-Advanced",
+    "data_url": "https://www.dropbox.com/scl/fi/jfqtppjry9dghjjs1adfk/Data_Gaydosik2019_Hematologic.tar.gz?rlkey=503yfk4yaebng1epvam4jz8zf&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/c8olix3ovh4lnoyhfeyd1/Meta-data_Gaydosik2019_Hematologic.tar.gz?rlkey=smyia9dcam6flxsm2dhy1c2xw&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Giustacchini2017_Hematologic",
+    "study_id_num": "20069",
+    "title": "Giustacchini et al. 2017",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "CML",
+    "technologies": [
+      "HiSeq 2000"
+    ],
+    "year": 2017,
+    "num_samples": 42,
+    "num_cells": 2287,
+    "paper_url": "https://www.nature.com/articles/nm.4336",
+    "data_url": "https://www.dropbox.com/scl/fi/te7g8rh5tipx3srl4e66l/Data_Giustacchini2017_Hematologic.tar.gz?rlkey=hhjc8kmhycfbw619s7peb2saq&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/5scp62z49e0sfc0zyw8vx/Meta-data_Giustacchini2017_Hematologic.tar.gz?rlkey=9q9z9y3w1d61f4dr7ma1sls8f&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Ledergor2018_Hematologic",
+    "study_id_num": "20085",
+    "title": "Ledergor et al. 2018",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "Multiple myeloma",
+    "technologies": [
+      "MARS-seq"
+    ],
+    "year": 2018,
+    "num_samples": 42,
+    "num_cells": 51840,
+    "paper_url": "https://www.nature.com/articles/s41591-018-0269-2",
+    "data_url": "https://www.dropbox.com/scl/fi/boonkpfhe1bfk7tcpry8o/Data_Ledergor2018_Hematologic.tar.gz?rlkey=gpbg39q8kw1h89a0nbw38enqm&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/w7s5jidci4s33ckjyj3h7/Meta-data_Ledergor2018_Hematologic.tar.gz?rlkey=z3kvs3la2ezvz3ec746yqzjoh&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Liu2021_Hematologic",
+    "study_id_num": "20090",
+    "title": "Liu et al. 2021",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "Multiple myeloma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 24,
+    "num_cells": 74986,
+    "paper_url": "https://www.nature.com/articles/s41467-021-22804-x",
+    "data_url": "https://www.dropbox.com/scl/fi/p5kbhywnj1wbu6wh6y4tk/Data_Liu2021_Hematologic.tar.gz?rlkey=3k400szp8w4q37evxy77sges8&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/5tkthi54mj1y4rgdiy75u/Meta-data_Liu2021_Hematologic.tar.gz?rlkey=u89dcd6e7foc4n0vyv069z1t9&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Nam2019_Hematologic",
+    "study_id_num": "20097",
+    "title": "Nam et al. 2019",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "Myeloproliferative neoplasms",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 10,
+    "num_cells": 31703,
+    "paper_url": "https://www.nature.com/articles/s41586-019-1367-0",
+    "data_url": "https://www.dropbox.com/scl/fi/f4cnt9z2gx7e7ctsf3sdr/Data_Nam2019_Hematologic.tar.gz?rlkey=fx7xa2sr8yjaan4p6kjm9037r&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/6kfcl5l8v2d9abomgy3lq/Meta-data_Nam2019_Hematologic.tar.gz?rlkey=4d3yn5ao7hw71dq66olc2hb1z&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Rendeiro2020_Hematologic",
+    "study_id_num": "20857",
+    "title": "Rendeiro et al. 2020",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "CLL",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 12,
+    "num_cells": 48016,
+    "paper_url": "https://www.nature.com/articles/s41467-019-14081-6",
+    "data_url": "https://www.dropbox.com/scl/fi/ajol9vbdkw7e6vdlgegd1/Data_Rendeiro2020_Hematologic.tar.gz?rlkey=vne2fmgqrvckswqro6eiwcd0f&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/pf7df9d9jno86pdmeqkau/Meta-data_Rendeiro2020_Hematologic.tar.gz?rlkey=ijtx02vncstonpv4nr4yr1ra6&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": false
+  },
+  {
+    "id": "Riether2020_Hematologic",
+    "study_id_num": "20860",
+    "title": "Riether et al. 2020",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "AML",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 4,
+    "num_cells": 8103,
+    "paper_url": "https://www.nature.com/articles/s41591-020-0910-8",
+    "data_url": "https://www.dropbox.com/scl/fi/6kt1fbi0h92ha9szx24ad/Data_Riether2020_Hematologic.tar.gz?rlkey=004s3kvgqugdpx3c5a7k8l7tv&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/rag8r32da2kvtg1f6lze9/Meta-data_Riether2020_Hematologic.tar.gz?rlkey=ci4xq1j092k9hiyzmn5kduxn9&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": false
+  },
+  {
+    "id": "Roider2020_Hematologic",
+    "study_id_num": "20863",
+    "title": "Roider et al. 2020",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "B cell lymphoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 12,
+    "num_cells": 35278,
+    "paper_url": "https://www.nature.com/articles/s41556-020-0532-x",
+    "data_url": "https://www.dropbox.com/scl/fi/dotmo635ydqmoi7g6jy9k/Data_Roider2020_Hematologic.tar.gz?rlkey=q8cp88dabilavhbyfmuq93q14&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/qiw2rqqbsdai4qqm2yx8s/Meta-data_Roider2020_Hematologic.tar.gz?rlkey=g32g48jccbmqizyhrm9q8wvtd&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Steen2021_Hematologic",
+    "study_id_num": "20884",
+    "title": "Steen et al. 2021",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "DLBCL",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 10,
+    "num_cells": 18197,
+    "paper_url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(21)00451-7",
+    "data_url": "https://www.dropbox.com/scl/fi/25daxap2fv90knsbo8llo/Data_Steen2021_Hematologic.tar.gz?rlkey=ulbpn755ahzk9zfzfp9oj4vut&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/130wphy21n68rzodsc22o/Meta-data_Steen2021_Hematologic.tar.gz?rlkey=jmp3i0a0msv8gajovh8oyrt5d&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Wu2020_Hematologic",
+    "study_id_num": "20114",
+    "title": "Wu et al. 2020",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "AML",
+    "technologies": [
+      "Microwell-seq"
+    ],
+    "year": 2020,
+    "num_samples": 41,
+    "num_cells": 194571,
+    "paper_url": "https://jhoonline.biomedcentral.com/articles/10.1186/s13045-020-00941-y",
+    "data_url": "https://www.dropbox.com/scl/fi/3h5mj2ghnf58drlyna9th/Data_Wu2020_Hematologic.tar.gz?rlkey=qvcj1912jjkccvkqy7onjctgh&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/l9segi3xbvmsd7afbqthb/Meta-data_Wu2020_Hematologic.tar.gz?rlkey=3yn9c17rls6bbnzjc9y8q4zbd&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhang2019_Hematologic",
+    "study_id_num": "20905",
+    "title": "Zhang et al. 2019",
+    "cancer_type": "Hematologic",
+    "disease_subtype": "Follicular lymphoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 4,
+    "num_cells": 7002,
+    "paper_url": "https://www.nature.com/articles/s41592-019-0529-1",
+    "data_url": "https://www.dropbox.com/scl/fi/mzap4shm86a00web6noev/Data_Zhang2019_Hematologic.tar.gz?rlkey=t0bdidcd4m9028hbiok0jxvah&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/8dl7ft7cold79k3r7lwh6/Meta-data_Zhang2019_Hematologic.tar.gz?rlkey=5942s6r2ouwdogtydm3kqt2sl&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

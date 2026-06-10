@@ -1,0 +1,108 @@
+[
+  {
+    "id": "Ma2019_Liver_Biliary",
+    "study_id_num": "20091",
+    "title": "Ma et al. 2019",
+    "cancer_type": "Liver_Biliary",
+    "disease_subtype": "HCC/iCCA",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 8,
+    "num_cells": 3018,
+    "paper_url": "http://www.sciencedirect.com/science/article/pii/S1535610819303757",
+    "data_url": "https://www.dropbox.com/scl/fi/vi8969rnsgxb7o2a0mr31/Data_Ma2019_Liver-Biliary.tar.gz?rlkey=0okv3bqvggk1bi6l7ov014qfv&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/yyly3rqx2e71vu8n0nx07/Meta-data_Ma2019_Liver-Biliary.tar.gz?rlkey=v31r6l7xw2izkxb26ofx3cf9c&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Sharma2020_Liver_Biliary",
+    "study_id_num": "20872",
+    "title": "Sharma et al. 2020",
+    "cancer_type": "Liver_Biliary",
+    "disease_subtype": "HCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 58,
+    "num_cells": 73589,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867420310825",
+    "data_url": "https://www.dropbox.com/scl/fi/7z0e1w0ob471tnh1quxmz/Data_Sharma2020_Liver-Biliary.tar.gz?rlkey=hknvilto1ibp4loeal8f472pf&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/v8iy6gbh50r7eckj1d9z3/Meta-data_Sharma2020_Liver-Biliary.tar.gz?rlkey=zcb8tjekuuhbl3i9wxrjnxhg2&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Sun2021_Liver_Biliary",
+    "study_id_num": "20109",
+    "title": "Sun et al. 2021",
+    "cancer_type": "Liver_Biliary",
+    "disease_subtype": "HCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 18,
+    "num_cells": 16498,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867420316135",
+    "data_url": "https://www.dropbox.com/scl/fi/h2zmdzjk2c2ywswzl8688/Data_Sun2021_Liver-Biliary.tar.gz?rlkey=jer8paty8a1lbau2g3o3nk4k3&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/r9p07q9zxq2xrueruqhme/Meta-data_Sun2021_Liver-Biliary.tar.gz?rlkey=i6idaw9yj2cve8addvnyrvcs6&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhang2019_Liver_Biliary",
+    "study_id_num": "20908",
+    "title": "Zhang et al. 2019",
+    "cancer_type": "Liver_Biliary",
+    "disease_subtype": "HCC",
+    "technologies": [
+      "10x",
+      "SmartSeq2"
+    ],
+    "year": 2019,
+    "num_samples": 42,
+    "num_cells": 73261,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867419311195",
+    "data_url": "https://www.dropbox.com/scl/fi/9zumng7o9jddfsqffu6yt/Data_Zhang2019_Liver-Biliary.tar.gz?rlkey=tot9jxh1jkpwvuprgsd2qd2i5&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/263sujyeqz3cvia0wjlad/Meta-data_Zhang2019_Liver-Biliary.tar.gz?rlkey=7p2t207y0xxhrz78m1qe79m3a&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zheng2017_Liver_Biliary",
+    "study_id_num": "20917",
+    "title": "Zheng et al. 2017",
+    "cancer_type": "Liver_Biliary",
+    "disease_subtype": "HCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2017,
+    "num_samples": 17,
+    "num_cells": 5063,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867417305962",
+    "data_url": "https://www.dropbox.com/scl/fi/mhgb601qt0ngrfupjiwpw/Data_Zheng2017_Liver-Biliary.tar.gz?rlkey=yy4cqa6q0nwhdnlqs6uozcird&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/5eepeo5kj8e3ztms57839/Meta-data_Zheng2017_Liver-Biliary.tar.gz?rlkey=ff5hshheh2tt0in5p4dzaiw5u&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

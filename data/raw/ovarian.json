@@ -1,0 +1,235 @@
+[
+  {
+    "id": "Geistlinger2020_Ovarian",
+    "study_id_num": "20788",
+    "title": "Geistlinger et al. 2020",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "HGSOC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 5,
+    "num_cells": 41031,
+    "paper_url": "https://aacrjournals.org/cancerres/article/80/20/4335/645870/Multiomic-Analysis-of-Subtype-Evolution-and",
+    "data_url": "https://www.dropbox.com/scl/fi/e56qzfue93c6rvmp1uqyh/Data_Geistlinger2020_Ovarian.tar.gz?rlkey=roji3qwv7hg82cs0lumu02haw&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/2x0cwsgtfxwduq9usaoio/Meta-data_Geistlinger2020_Ovarian.tar.gz?rlkey=11aln0ewygm84f5rffw1skjqa&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Izar2020_Ovarian",
+    "study_id_num": "20073",
+    "title": "Izar et al. 2020",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "HGSOC",
+    "technologies": [
+      "10x",
+      "SmartSeq2"
+    ],
+    "year": 2020,
+    "num_samples": 14,
+    "num_cells": 10788,
+    "paper_url": "https://www.nature.com/articles/s41591-020-0926-0",
+    "data_url": "https://www.dropbox.com/scl/fi/hrnswpi1hvk585y6dbubh/Data_Izar2020_Ovarian.tar.gz?rlkey=91o4x8scuoa8vbn2t6tn2qxx5&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/t6fsws1a3bxiydn6uuvk8/Meta-data_Izar2020_Ovarian.tar.gz?rlkey=rejw6uvrkg22er6lzpyd0zji4&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Nath2021_Ovarian",
+    "study_id_num": "20098",
+    "title": "Nath et al. 2021",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "HGSOC",
+    "technologies": [
+      "10x",
+      "iCell8"
+    ],
+    "year": 2021,
+    "num_samples": 18,
+    "num_cells": 41729,
+    "paper_url": "https://www.nature.com/articles/s41467-021-23171-3",
+    "data_url": "https://www.dropbox.com/scl/fi/66cf245aafezdh24ei9r1/Data_Nath2021_Ovarian.tar.gz?rlkey=1pw4v49dnqjq8291gw8ybo1oz&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/zhdelewryw2nvi50nl60u/Meta-data_Nath2021_Ovarian.tar.gz?rlkey=47crqz0cehw2qymey2p4cucdd&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Olalekan2021_Ovarian",
+    "study_id_num": "20101",
+    "title": "Olalekan et al. 2021",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "Ovarian",
+    "technologies": [
+      "Drop-seq"
+    ],
+    "year": 2021,
+    "num_samples": 6,
+    "num_cells": 9885,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S2211124721005076",
+    "data_url": "https://www.dropbox.com/scl/fi/pcv405q49ajdckwtsl8lg/Data_Olalekan2021_Ovarian.tar.gz?rlkey=pmdrkvffv2wwcm1yqzzv0k79r&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/h20ghe4d01h9cv72b1v8z/Meta-data_Olalekan2021_Ovarian.tar.gz?rlkey=mmsy3g88u90jlvfq089xbjhmb&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Olbrecht2021_Ovarian",
+    "study_id_num": "20836",
+    "title": "Olbrecht et al. 2021",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "HGSTOC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 11,
+    "num_cells": 15528,
+    "paper_url": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-021-00922-x",
+    "data_url": "https://www.dropbox.com/scl/fi/5fhy68kme80oo22zpp7de/Data_Olbrecht2021_Ovarian.tar.gz?rlkey=m3wxolitxiawkyoieptyhi31j&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/59i6jnq5qdmtfcy7fzg9d/Meta-data_Olbrecht2021_Ovarian.tar.gz?rlkey=3ykhle90unekrdo6uw5y7p2h5&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Qian2020_Ovarian",
+    "study_id_num": "20107",
+    "title": "Qian et al. 2020",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "Ovarian",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 4,
+    "num_cells": 16951,
+    "paper_url": "https://www.nature.com/articles/s41422-020-0355-0",
+    "data_url": "https://www.dropbox.com/scl/fi/jeyhtp53n79p41oknsvdu/Data_Qian2020_Ovarian.tar.gz?rlkey=j6vcmcg0qdipzqc1dmsmsaj0w&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/00nltkkjuzzcd4z7kt3ya/Meta-data_Qian2020_Ovarian.tar.gz?rlkey=4znxuqqumwesqooprvo1e64gw&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Regner2021_Ovarian",
+    "study_id_num": "20854",
+    "title": "Regner et al. 2021",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "Ovarian and Endometrial tumors",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 11,
+    "num_cells": 65144,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S109727652100842X",
+    "data_url": "https://www.dropbox.com/scl/fi/tf7wke99na8my6e1d4cjq/Data_Regner2021_Ovarian.tar.gz?rlkey=6a9sglp68avnj0u1z1ibfplpu&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/kyae3jqbeen7l5zefwvoc/Meta-data_Regner2021_Ovarian.tar.gz?rlkey=z4swcgc6s8aos8iog2evboeqw&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Shih2018_Ovarian",
+    "study_id_num": "20875",
+    "title": "Shih et al. 2018",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "Ovarian cancer",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2018,
+    "num_samples": 18,
+    "num_cells": 3066,
+    "paper_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0206785",
+    "data_url": "https://www.dropbox.com/scl/fi/6nokx9keztpzzmi7m6hgn/Data_Shih2018_Ovarian.tar.gz?rlkey=b1m0ogls64dx66eqapoddc9ef&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/9pvkarphz11zpp0kcd0b9/Meta-data_Shih2018_Ovarian.tar.gz?rlkey=1x4sefscx4h4230z8aunuvfl4&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Tang-Huau2018_Ovarian",
+    "study_id_num": "20890",
+    "title": "Tang-Huau et al. 2018",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "Ovarian cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2018,
+    "num_samples": 4,
+    "num_cells": 8404,
+    "paper_url": "https://www.nature.com/articles/s41467-018-04985-0",
+    "data_url": "https://www.dropbox.com/scl/fi/6g78ztso1nquk84j9lv39/Data_Tang-Huau2018_Ovarian.tar.gz?rlkey=glh7c3ztq1g7rjmrb3t0s1sp8&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/vd3jq8ovkkxzz2pf75thw/Meta-data_Tang-Huau2018_Ovarian.tar.gz?rlkey=c0cls8lfcqqmbzkxse34brn13&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhang2019_Ovarian",
+    "study_id_num": "20911",
+    "title": "Zhang et al. 2019",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "HGSOC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 2,
+    "num_cells": 4848,
+    "paper_url": "https://www.nature.com/articles/s41592-019-0529-1",
+    "data_url": "https://www.dropbox.com/scl/fi/xodvbb2ozhyde2rm83q9c/Data_Zhang2019_Ovarian.tar.gz?rlkey=r2p1s9uj370854h226llzxpt6&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/drs9docefehgjdo7mqs5q/Meta-data_Zhang2019_Ovarian.tar.gz?rlkey=7nxr2m3tis24j91upl28oybza&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhang2022_Ovarian",
+    "study_id_num": "20914",
+    "title": "Zhang et al. 2022",
+    "cancer_type": "Ovarian",
+    "disease_subtype": "HGSOC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2022,
+    "num_samples": 22,
+    "num_cells": 51786,
+    "paper_url": "https://www.science.org/doi/10.1126/sciadv.abm1831",
+    "data_url": "https://www.dropbox.com/scl/fi/o3z53txjhsh8jdxmfd0bt/Data_Zhang2022_Ovarian.tar.gz?rlkey=jd6qix1ntvu0tnasy6nbois5o&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/hvt9avgpv1t7do3ycc3ij/Meta-data_Zhang2022_Ovarian.tar.gz?rlkey=j8xqlgeep5a6tp349gixn70tw&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

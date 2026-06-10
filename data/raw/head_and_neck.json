@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Chen2020_Head_and_Neck",
+    "study_id_num": "20052",
+    "title": "Chen et al. 2020",
+    "cancer_type": "Head_and_Neck",
+    "disease_subtype": "Nasopharyngeal carcinoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 14,
+    "num_cells": 71896,
+    "paper_url": "https://www.nature.com/articles/s41422-020-0374-x",
+    "data_url": "https://www.dropbox.com/scl/fi/xgjb48acmwxetabibq865/Data_Chen2020_Head-and-Neck.tar.gz?rlkey=sjgvdhd5habrsl05jor7e5c4t&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/0f1hzymc2zwkw1fh8w34z/Meta-data_Chen2020_Head-and-Neck.tar.gz?rlkey=mp42az689b5yea4e6pb7qmxhb&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Cillo2020_Head_and_Neck",
+    "study_id_num": "20776",
+    "title": "Cillo et al. 2020",
+    "cancer_type": "Head_and_Neck",
+    "disease_subtype": "HNSCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 48,
+    "num_cells": 92569,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S1074761319304959",
+    "data_url": "https://www.dropbox.com/scl/fi/remwxxauka7243ndqcdz3/Data_Cillo2020_Head-and-Neck.tar.gz?rlkey=r6qncup4ifdbsevbvyyaijsu2&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/2n96erjfoe22wk848k9nq/Meta-data_Cillo2020_Head-and-Neck.tar.gz?rlkey=s4oqmb3jt8x34foqsy79vyoul&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Kürten2021_Head_and_Neck",
+    "study_id_num": null,
+    "title": "Kürten et al. 2021",
+    "cancer_type": "Head_and_Neck",
+    "disease_subtype": "HNSCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 33,
+    "num_cells": 62700,
+    "paper_url": "https://www.nature.com/articles/s41467-021-27619-4",
+    "data_url": "https://www.dropbox.com/scl/fi/ujuufns613yl72lol9g0z/Data_K-rten2021_Head-and-Neck.tar.gz?rlkey=g434xmk2pti37t0a7ffkitfsd&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/85riem966wrzhvwhgcc2u/Meta-data_K-rten2021_Head-and-Neck.tar.gz?rlkey=a8lti0sofll8ivkikduwm7j2c&dl=1",
+    "has_cell_types": false,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": false,
+    "has_cell_cycle": false
+  },
+  {
+    "id": "Puram2017_Head_and_Neck",
+    "study_id_num": "20104",
+    "title": "Puram et al. 2017",
+    "cancer_type": "Head_and_Neck",
+    "disease_subtype": "HNSCC",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2017,
+    "num_samples": 18,
+    "num_cells": 5902,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867417312709",
+    "data_url": "https://www.dropbox.com/scl/fi/7o15xy78muc6qktl436v5/Data_Puram2017_Head-and-Neck.tar.gz?rlkey=s2d0jd97vegfoy66whnbaot54&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/55wxeq2hk8p2cac7x5dbm/Meta-data_Puram2017_Head-and-Neck.tar.gz?rlkey=xssgpoeuhnzq9ulfchccl8t8v&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

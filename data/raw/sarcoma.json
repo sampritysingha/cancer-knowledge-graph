@@ -1,0 +1,45 @@
+[
+  {
+    "id": "Jerby-Arnon2021_Sarcoma",
+    "study_id_num": "20077",
+    "title": "Jerby-Arnon et al. 2021",
+    "cancer_type": "Sarcoma",
+    "disease_subtype": "Synovial sarcoma",
+    "technologies": [
+      "10x",
+      "SmartSeq2"
+    ],
+    "year": 2021,
+    "num_samples": 15,
+    "num_cells": 16125,
+    "paper_url": "https://www.nature.com/articles/s41591-020-01212-6",
+    "data_url": "https://www.dropbox.com/scl/fi/bewdifp9qwt8ie8iek5ct/Data_Jerby-Arnon2021_Sarcoma.tar.gz?rlkey=6ajnrr81f3ep1jfqqot498qmo&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/rhmt6mogqh6fv246ol3qi/Meta-data_Jerby-Arnon2021_Sarcoma.tar.gz?rlkey=8z83fb3086q046m2y63d1bqr3&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhou2020_Sarcoma",
+    "study_id_num": "20122",
+    "title": "Zhou et al. 2020",
+    "cancer_type": "Sarcoma",
+    "disease_subtype": "Osteosarcoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 11,
+    "num_cells": 64557,
+    "paper_url": "https://www.nature.com/articles/s41467-020-20059-6",
+    "data_url": "https://www.dropbox.com/scl/fi/g3ou34unwxlnt2mcm7mer/Data_Zhou2020_Sarcoma.tar.gz?rlkey=0czkg02vc89jdvt2p67iaxifq&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/cqj7qa5fvw480pqi89byd/Meta-data_Zhou2020_Sarcoma.tar.gz?rlkey=00vulz6t7u7hms15asurkar54&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

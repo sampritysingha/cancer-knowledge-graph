@@ -1,0 +1,87 @@
+[
+  {
+    "id": "Dong2020_Neuroendocrine",
+    "study_id_num": "20059",
+    "title": "Dong et al. 2020",
+    "cancer_type": "Neuroendocrine",
+    "disease_subtype": "Neuroblastoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 13,
+    "num_cells": 55190,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S1535610820304256",
+    "data_url": "https://www.dropbox.com/scl/fi/mvb8uevn5h497cpzde4jq/Data_Dong2020_Neuroendocrine.tar.gz?rlkey=v9aiwotok87yje44stfwt8knk&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/dqzqcw44np14b2ryc2bej/Meta-data_Dong2020_Neuroendocrine.tar.gz?rlkey=31czljwtbuh8ggnipi8xwani2&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Jansky2021_Neuroendocrine",
+    "study_id_num": "20074",
+    "title": "Jansky et al. 2021",
+    "cancer_type": "Neuroendocrine",
+    "disease_subtype": "Neuroblastoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 14,
+    "num_cells": 64769,
+    "paper_url": "https://www.nature.com/articles/s41588-021-00806-1",
+    "data_url": "https://www.dropbox.com/scl/fi/3hm4meeu8q0qz9d2e1eaw/Data_Jansky2021_Neuroendocrine.tar.gz?rlkey=ro65d230ippkd00za1js1wcy0&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/admjp7ftksoblyzhzlg9h/Meta-data_Jansky2021_Neuroendocrine.tar.gz?rlkey=dbyxenvzsobng3t7ydwvus54b&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Kildisiute2021_Neuroendocrine",
+    "study_id_num": "20081",
+    "title": "Kildisiute et al. 2021",
+    "cancer_type": "Neuroendocrine",
+    "disease_subtype": "Neuroblastoma",
+    "technologies": [
+      "10x",
+      "CEL-seq2"
+    ],
+    "year": 2021,
+    "num_samples": 21,
+    "num_cells": 19723,
+    "paper_url": "https://advances.sciencemag.org/node/248364.full",
+    "data_url": "https://www.dropbox.com/scl/fi/lgiahzdgvt92wf1x2bqy7/Data_Kildisiute2021_Neuroendocrine.tar.gz?rlkey=anls2ppfe86b6tsj36w9xu10k&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/qp28g457yni3aox8avey1/Meta-data_Kildisiute2021_Neuroendocrine.tar.gz?rlkey=rh578quviarlcd20uuitaeo9a&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Rao2020_Neuroendocrine",
+    "study_id_num": "20851",
+    "title": "Rao et al. 2020",
+    "cancer_type": "Neuroendocrine",
+    "disease_subtype": "Small intestinal neuroendocrine tumor",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 2,
+    "num_cells": 4739,
+    "paper_url": "http://molecularcasestudies.cshlp.org/content/6/2/a004978.long",
+    "data_url": "https://www.dropbox.com/scl/fi/852uzgfxzy416m6n3kvtn/Data_Rao2020_Neuroendocrine.tar.gz?rlkey=04fyx541fwvh35bmaut3l2tez&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/nw8m8aossprjlr2e9x5bv/Meta-data_Rao2020_Neuroendocrine.tar.gz?rlkey=gx59jw2o7ht8y5xhi3zkd2uvk&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

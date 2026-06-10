@@ -1,0 +1,233 @@
+[
+  {
+    "id": "Bischoff2021_Lung",
+    "study_id_num": "20764",
+    "title": "Bischoff et al. 2021",
+    "cancer_type": "Lung",
+    "disease_subtype": "Lung adenocarcinoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 20,
+    "num_cells": 120961,
+    "paper_url": "https://www.nature.com/articles/s41388-021-02054-3",
+    "data_url": "https://www.dropbox.com/scl/fi/08bjhmr5b7zcr9w3qm37n/Data_Bischoff2021_Lung.tar.gz?rlkey=xlv2vwb5xenzczoo9jiktr1ry&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/5phcsqxntjdjjfxypf4l3/Meta-data_Bischoff2021_Lung.tar.gz?rlkey=gmn535v9fqtqaqibvjria1lks&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Chan2021_Lung",
+    "study_id_num": "20767",
+    "title": "Chan et al. 2021",
+    "cancer_type": "Lung",
+    "disease_subtype": "SCLC, Lung Adenocarcinoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 37,
+    "num_cells": 86662,
+    "paper_url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(21)00497-9",
+    "data_url": "https://www.dropbox.com/scl/fi/mn5xe6x5hufjy2j570r3y/Data_Chan2021_Lung.tar.gz?rlkey=gptwkhhao0yz3xw0b0olf1l9u&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/n6i0d3km34y5txol8hicy/Meta-data_Chan2021_Lung.tar.gz?rlkey=c6wsubisf8jsnq4ydsppkueec&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Guo2018_Lung",
+    "study_id_num": "20803",
+    "title": "Guo et al. 2018",
+    "cancer_type": "Lung",
+    "disease_subtype": "NSCLC",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2018,
+    "num_samples": 40,
+    "num_cells": 12346,
+    "paper_url": "https://www.nature.com/articles/s41591-018-0045-3",
+    "data_url": "https://www.dropbox.com/scl/fi/xm4x3thusfqi7vhqbkds6/Data_Guo2018_Lung.tar.gz?rlkey=cnxhnn4c7brjbq6cbdbo2cg5u&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/ni6ja6vcahj1xehyesy6w/Meta-data_Guo2018_Lung.tar.gz?rlkey=dsyaeztbjoa4zkz5p6vjp1ya1&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Ireland2020_Lung",
+    "study_id_num": "20072",
+    "title": "Ireland et al. 2020",
+    "cancer_type": "Lung",
+    "disease_subtype": "SCLC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 12,
+    "num_cells": 31258,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S153561082030218X",
+    "data_url": "https://www.dropbox.com/scl/fi/8b4p8d551dv9wp0mt4blg/Data_Ireland2020_Lung.tar.gz?rlkey=xidxajfu4ynnbl6f3lw9owqlm&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/0k2lt05cdvc6639h2j3uq/Meta-data_Ireland2020_Lung.tar.gz?rlkey=t9jwymniruu2ia4fh0s33n4di&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": false
+  },
+  {
+    "id": "Kim2020_Lung",
+    "study_id_num": "20082",
+    "title": "Kim et al. 2020",
+    "cancer_type": "Lung",
+    "disease_subtype": "Lung adenocarcinoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 14,
+    "num_cells": 32493,
+    "paper_url": "https://www.nature.com/articles/s41467-020-16164-1",
+    "data_url": "https://www.dropbox.com/scl/fi/n3hg4fj9bth2tkroej6t2/Data_Kim2020_Lung.tar.gz?rlkey=fxabtlt57pexdj7hdhvddzyjx&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/0vvy8pugcvfz50cut60gy/Meta-data_Kim2020_Lung.tar.gz?rlkey=hrg78tcmlt7l7py1em19y51g7&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Laughney2020_Lung",
+    "study_id_num": "20084",
+    "title": "Laughney et al. 2020",
+    "cancer_type": "Lung",
+    "disease_subtype": "Lung cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 17,
+    "num_cells": 40505,
+    "paper_url": "https://www.nature.com/articles/s41591-019-0750-6",
+    "data_url": "https://www.dropbox.com/scl/fi/idlzf638lbwtejs3oruoe/Data_Laughney2020_Lung.tar.gz?rlkey=wu1a2fbj2n4iyya5mf2q1on1b&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/bxagrx8emjcca2h69qwk0/Meta-data_Laughney2020_Lung.tar.gz?rlkey=b715kxnv7f7edc11itp0ap417&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Maynard2020_Lung",
+    "study_id_num": "20093",
+    "title": "Maynard et al. 2020",
+    "cancer_type": "Lung",
+    "disease_subtype": "Lung cancer",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2020,
+    "num_samples": 50,
+    "num_cells": 19777,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867420308825",
+    "data_url": "https://www.dropbox.com/scl/fi/py7z9tgjdp1m3aw2zop7x/Data_Maynard2020_Lung.tar.gz?rlkey=rirsnfhqus3indqpp5g02ce1u&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/r62e9vf0uo60i5fpfsrd3/Meta-data_Maynard2020_Lung.tar.gz?rlkey=on1mc7puyky0tsnlzkg12l0zb&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Qian2020_Lung",
+    "study_id_num": "20106",
+    "title": "Qian et al. 2020",
+    "cancer_type": "Lung",
+    "disease_subtype": "Lung cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 8,
+    "num_cells": 27262,
+    "paper_url": "https://www.nature.com/articles/s41422-020-0355-0",
+    "data_url": "https://www.dropbox.com/scl/fi/361w3739nwvc89l2gx4u8/Data_Qian2020_Lung.tar.gz?rlkey=4w00kvwlnp3jz6fmmtoebao5j&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/4jtax8aklbhszx80krl3f/Meta-data_Qian2020_Lung.tar.gz?rlkey=6hbdtx9ro7n8hdi0z5jti0ikd&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Song2019_Lung",
+    "study_id_num": "20878",
+    "title": "Song et al. 2019",
+    "cancer_type": "Lung",
+    "disease_subtype": "NSCLC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 6,
+    "num_cells": 8772,
+    "paper_url": "https://onlinelibrary.wiley.com/doi/10.1002/cam4.2113",
+    "data_url": "https://www.dropbox.com/scl/fi/k7yd3cine5dmwsjgv839h/Data_Song2019_Lung.tar.gz?rlkey=y9ipfcxsu5btza7j8n2wvpnul&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/eyecfgjefrksfv3ve0qar/Meta-data_Song2019_Lung.tar.gz?rlkey=qiz9mluost6nqh11ddcze84w2&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": false
+  },
+  {
+    "id": "Xing2021_Lung",
+    "study_id_num": "20115",
+    "title": "Xing et al. 2021",
+    "cancer_type": "Lung",
+    "disease_subtype": "Lung cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 31,
+    "num_cells": 118293,
+    "paper_url": "https://advances.sciencemag.org/content/7/5/eabd9738",
+    "data_url": "https://www.dropbox.com/scl/fi/3ll4j9tdur4485of8s3yf/Data_Xing2021_Lung.tar.gz?rlkey=a4l934jl6hwgqo2tx8f4fuxrk&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/7rawj2jnq8m4wthh9alvg/Meta-data_Xing2021_Lung.tar.gz?rlkey=fdj0tbhi1zi8gnkf6ng724m8t&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zilionis2019_Lung",
+    "study_id_num": "20920",
+    "title": "Zilionis et al. 2019",
+    "cancer_type": "Lung",
+    "disease_subtype": "NSCLC",
+    "technologies": [
+      "inDrop"
+    ],
+    "year": 2019,
+    "num_samples": 7,
+    "num_cells": 31179,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S1074761319301268",
+    "data_url": "https://www.dropbox.com/scl/fi/ot0tjg6254ne6hqzp11zv/Data_Zilionis2019_Lung.tar.gz?rlkey=kxqcfab6vaj043bvfkiepx2w9&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/0npq2qqtbap05mlzloqvd/Meta-data_Zilionis2019_Lung.tar.gz?rlkey=j9h9kck83ybltirr2t0cnudna&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

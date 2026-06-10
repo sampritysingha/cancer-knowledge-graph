@@ -1,0 +1,107 @@
+[
+  {
+    "id": "Chen2021_Colorectal",
+    "study_id_num": "20770",
+    "title": "Chen et al. 2021",
+    "cancer_type": "Colorectal",
+    "disease_subtype": "Colon adenoma",
+    "technologies": [
+      "Modified InDrop"
+    ],
+    "year": 2021,
+    "num_samples": 121,
+    "num_cells": 122811,
+    "paper_url": "https://www.cell.com/cell/fulltext/S0092-8674(21)01381-7",
+    "data_url": "https://www.dropbox.com/scl/fi/nf2w09auzxrouwrgl49gh/Data_Chen2021_Colorectal.tar.gz?rlkey=p55t4lqltuinom3leg1fjg3v8&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/djf5r8o0qo9s30a2xug7x/Meta-data_Chen2021_Colorectal.tar.gz?rlkey=o59ymkpnlwqqlso95hk810u1w&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Lee2020_Colorectal",
+    "study_id_num": "20086",
+    "title": "Lee et al. 2020",
+    "cancer_type": "Colorectal",
+    "disease_subtype": "CRC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 15,
+    "num_cells": 21657,
+    "paper_url": "https://www.nature.com/articles/s41588-020-0636-z",
+    "data_url": "https://www.dropbox.com/scl/fi/6s8wo5wc311g5koz2nyep/Data_Lee2020_Colorectal.tar.gz?rlkey=lqfq6llcul4ghvhhl3ytxzk04&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/go3m1x3j3gtmhmjexbvk6/Meta-data_Lee2020_Colorectal.tar.gz?rlkey=4p2qlwuz3ay3oztnun3b9kgfu&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Li2017_Colorectal",
+    "study_id_num": "20087",
+    "title": "Li et al. 2017",
+    "cancer_type": "Colorectal",
+    "disease_subtype": "CRC",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2017,
+    "num_samples": 18,
+    "num_cells": 590,
+    "paper_url": "https://www.nature.com/articles/ng.3818",
+    "data_url": "https://www.dropbox.com/scl/fi/n9x8x9rio3fwhtkt0pwrr/Data_Li2017_Colorectal.tar.gz?rlkey=874vywk3fcniwgut4rsmlr56s&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/goa0335tfndvnk6616ggo/Meta-data_Li2017_Colorectal.tar.gz?rlkey=9d6i5qo53kjq16kyygzx5rlv6&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Pelka2021_Colorectal",
+    "study_id_num": "20842",
+    "title": "Pelka et al. 2021",
+    "cancer_type": "Colorectal",
+    "disease_subtype": "Colorectal cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 100,
+    "num_cells": 370115,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867421009454",
+    "data_url": "https://www.dropbox.com/scl/fi/2ejgsn2w8k8antywx8npt/Data_Pelka2021_Colorectal.tar.gz?rlkey=fpcqjaa504jue0iwxj4a4vfs4&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/kmmtf5ipmbhn35jtzz1r9/Meta-data_Pelka2021_Colorectal.tar.gz?rlkey=ynuxww25uau686l9h2i6w7mby&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Zhang2018_Colorectal",
+    "study_id_num": "20899",
+    "title": "Zhang et al. 2018",
+    "cancer_type": "Colorectal",
+    "disease_subtype": "Colorectal cancer",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2018,
+    "num_samples": 33,
+    "num_cells": 11138,
+    "paper_url": "https://www.nature.com/articles/s41586-018-0694-x",
+    "data_url": "https://www.dropbox.com/scl/fi/eymfll83lzfg9vaon4zjy/Data_Zhang2018_Colorectal.tar.gz?rlkey=t10p0jb1scri0ibri71us18pz&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/5qd2k4pj8l82kr8mvtr0m/Meta-data_Zhang2018_Colorectal.tar.gz?rlkey=122xy5n9suscnln3obdlxr69p&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

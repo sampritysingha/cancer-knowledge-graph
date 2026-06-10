@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Chen2021_Prostate",
+    "study_id_num": "20053",
+    "title": "Chen et al. 2021",
+    "cancer_type": "Prostate",
+    "disease_subtype": "Prostate cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2021,
+    "num_samples": 13,
+    "num_cells": 36424,
+    "paper_url": "https://www.nature.com/articles/s41556-020-00613-6",
+    "data_url": "https://www.dropbox.com/scl/fi/e0p4f085z1xu2esv9zm6o/Data_Chen2021_Prostate.tar.gz?rlkey=gvoiyhjhgb8e0w2nzzsndgzt6&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/j25za7cj7y0pqharmqr1z/Meta-data_Chen2021_Prostate.tar.gz?rlkey=947bf6pie44nt6smkiapiruss&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Dong2020_Prostate",
+    "study_id_num": "20060",
+    "title": "Dong et al. 2020",
+    "cancer_type": "Prostate",
+    "disease_subtype": "Prostate cancer",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 6,
+    "num_cells": 21292,
+    "paper_url": "https://www.nature.com/articles/s42003-020-01476-1",
+    "data_url": "https://www.dropbox.com/scl/fi/f4foh1noqglwq2rxfw1f5/Data_Dong2020_Prostate.tar.gz?rlkey=fikh1fwgkum9l8zrc4kbi1dsi&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/efetk1s6pncuqf970597w/Meta-data_Dong2020_Prostate.tar.gz?rlkey=ltlxst2hfd9o0l4xe563gyd33&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "He2021_Prostate",
+    "study_id_num": "20806",
+    "title": "He et al. 2021",
+    "cancer_type": "Prostate",
+    "disease_subtype": "Metastatic prostate cancer",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2021,
+    "num_samples": 15,
+    "num_cells": 2170,
+    "paper_url": "https://www.nature.com/articles/s41591-021-01244-6",
+    "data_url": "https://www.dropbox.com/scl/fi/jiwf6n9iny4limv4gnc4m/Data_He2021_Prostate.tar.gz?rlkey=63d4khr3x25eeygv1kua22m5z&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/aqn5q60zz8zq6qsek38q5/Meta-data_He2021_Prostate.tar.gz?rlkey=lpz4qlizmuqw45mtjdldoqahn&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Song2022_Prostate",
+    "study_id_num": "20881",
+    "title": "Song et al. 2022",
+    "cancer_type": "Prostate",
+    "disease_subtype": "Prostate cancer",
+    "technologies": [
+      "Seq-Well S3"
+    ],
+    "year": 2022,
+    "num_samples": 15,
+    "num_cells": 21743,
+    "paper_url": "https://www.nature.com/articles/s41467-021-27322-4",
+    "data_url": "https://www.dropbox.com/scl/fi/5s1dheawh1e06hq2x50c9/Data_Song2022_Prostate.tar.gz?rlkey=mppjo7fese8taaxhyftionwn1&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/dnpp9d4iflbvpj8qz268w/Meta-data_Song2022_Prostate.tar.gz?rlkey=z68gff2hwbws595ye35xwklvd&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

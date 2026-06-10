@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Biermann2022_Skin",
+    "study_id_num": "20761",
+    "title": "Biermann et al. 2022",
+    "cancer_type": "Skin",
+    "disease_subtype": "Metastatic melanoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2022,
+    "num_samples": 32,
+    "num_cells": 136973,
+    "paper_url": "https://www.cell.com/cell/fulltext/S0092-8674(22)00712-7",
+    "data_url": "https://www.dropbox.com/scl/fi/y0crw564p468wp94ua8he/Data_Biermann2022_Skin.tar.gz?rlkey=xq6n55fyfsjuyqminns00eo28&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/hie2bh542e7rgygkts93j/Meta-data_Biermann2022_Skin.tar.gz?rlkey=pugfopoav4acyosqom7eo2cxl&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": false,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Ferrari2019_Skin",
+    "study_id_num": "20782",
+    "title": "Ferrari de Andrade et al. 2019",
+    "cancer_type": "Skin",
+    "disease_subtype": "Metastatic melanoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 12,
+    "num_cells": 40823,
+    "paper_url": "https://insight.jci.org/articles/view/133103",
+    "data_url": "https://www.dropbox.com/scl/fi/rvuoz5u690543hmo8osth/Data_Ferrari-de-Andrade2019_Skin.tar.gz?rlkey=zmhwl6g7gwv3xxx7qi3r1lrp7&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/xht0ywor5zhddlvuaezth/Meta-data_Ferrari-de-Andrade2019_Skin.tar.gz?rlkey=w2o8t6nyz14z1j3ux88i11r40&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Jerby-Arnon2018_Skin",
+    "study_id_num": "20076",
+    "title": "Jerby-Arnon et al. 2018",
+    "cancer_type": "Skin",
+    "disease_subtype": "Melanoma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2018,
+    "num_samples": 32,
+    "num_cells": 7186,
+    "paper_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6410377/",
+    "data_url": "https://www.dropbox.com/scl/fi/qq8e5zo71y4sr92a4gyh4/Data_Jerby-Arnon2018_Skin.tar.gz?rlkey=fcg33knlctj2hgg3l9ruj5ev4&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/qgo3gcxng7gceqhphh6rw/Meta-data_Jerby-Arnon2018_Skin.tar.gz?rlkey=6sls3l36o2n2asdrnujuw9zjg&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Ji2020_Skin",
+    "study_id_num": "20078",
+    "title": "Ji et al. 2020",
+    "cancer_type": "Skin",
+    "disease_subtype": "Skin SCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 10,
+    "num_cells": 48164,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867420306723",
+    "data_url": "https://www.dropbox.com/scl/fi/2kcwh0bzbclatj6zcla20/Data_Ji2020_Skin.tar.gz?rlkey=f8tats8jgaf481gfddcas4vhm&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/yj273p7rsd8qctqqwr3je/Meta-data_Ji2020_Skin.tar.gz?rlkey=e8qqhnpkxpoi6psq3vkavsjth&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Li2019_Skin",
+    "study_id_num": "20830",
+    "title": "Li et al. 2019",
+    "cancer_type": "Skin",
+    "disease_subtype": "Melanoma",
+    "technologies": [
+      "MARS-seq"
+    ],
+    "year": 2019,
+    "num_samples": 27,
+    "num_cells": 78336,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S009286741831568X",
+    "data_url": "https://www.dropbox.com/scl/fi/1krjqfommrghjugeqw3fq/Data_Li2019_Skin.tar.gz?rlkey=d4xyxgr1qxe3cx2bgd8lc5ok9&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/2orah01ltbh7qpiybxeqz/Meta-data_Li2019_Skin.tar.gz?rlkey=u4za7d1uefbw65e2m1lxtox7t&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Mahuron2020_Skin",
+    "study_id_num": "20833",
+    "title": "Mahuron et al. 2020",
+    "cancer_type": "Skin",
+    "disease_subtype": "Metastatic melanoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 6,
+    "num_cells": 27935,
+    "paper_url": "https://rupress.org/jem/article/217/9/e20192080/151858/Layilin-augments-integrin-activation-to-promote",
+    "data_url": "https://www.dropbox.com/scl/fi/ah93wpw1hhyt1zfijamvx/Data_Mahuron2020_Skin.tar.gz?rlkey=zvsc3v5awncve7lb91zuraqbc&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/7fmqjwwau97bvanilfmap/Meta-data_Mahuron2020_Skin.tar.gz?rlkey=95o8x81vzothwxw6y4aewxrzv&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Paulson2020_Skin",
+    "study_id_num": "20839",
+    "title": "Paulson et al. 2020",
+    "cancer_type": "Skin",
+    "disease_subtype": "Merkel cell carcinoma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 8,
+    "num_cells": 31376,
+    "paper_url": "https://www.nature.com/articles/s41467-018-06300-3",
+    "data_url": "https://www.dropbox.com/scl/fi/0semr1afsxdzb6gw0k3at/Data_Paulson2020_Skin.tar.gz?rlkey=5kxmyc2nkxzkbml4s5fgwya98&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/swv9dj0hfqms0ne5cp3by/Meta-data_Paulson2020_Skin.tar.gz?rlkey=7c907spltdxrrikt2cl5b08qi&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Sade-Feldman2018_Skin",
+    "study_id_num": "20866",
+    "title": "Sade-Feldman et al. 2018",
+    "cancer_type": "Skin",
+    "disease_subtype": "Primary melanoma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2018,
+    "num_samples": 48,
+    "num_cells": 16291,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867418313941",
+    "data_url": "https://www.dropbox.com/scl/fi/nekanicidlj1ryi2ydxyz/Data_Sade-Feldman2018_Skin.tar.gz?rlkey=qqjo6r77zpyre4727wnc3q8r0&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/rdlml0vx2zlbayzy6m1y7/Meta-data_Sade-Feldman2018_Skin.tar.gz?rlkey=nk81e161a27nk62b4uv0ub6ig&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Tirosh2016_Skin",
+    "study_id_num": "20111",
+    "title": "Tirosh et al. 2016",
+    "cancer_type": "Skin",
+    "disease_subtype": "Melanoma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2016,
+    "num_samples": 19,
+    "num_cells": 4645,
+    "paper_url": "https://science.sciencemag.org/content/352/6282/189",
+    "data_url": "https://www.dropbox.com/scl/fi/kkpn6efc71xhcftvhmv91/Data_Tirosh2016_Skin.tar.gz?rlkey=ulf28q9mfozkvfyicgum1ed14&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/ddbwazjc89kug0bp3c6di/Meta-data_Tirosh2016_Skin.tar.gz?rlkey=0iwzb4uk5155s3abxf2kd9jao&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Yost2019_Skin",
+    "study_id_num": "20896",
+    "title": "Yost et al. 2019",
+    "cancer_type": "Skin",
+    "disease_subtype": "BCC, SCC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 30,
+    "num_cells": 79046,
+    "paper_url": "https://www.nature.com/articles/s41591-019-0522-3",
+    "data_url": "https://www.dropbox.com/scl/fi/i6tsjrqpou3oshuckl1bx/Data_Yost2019_Skin.tar.gz?rlkey=nueyzcdrjtnorevswcj7qpc6v&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/t57gnu0f2vuk4pdcr389m/Meta-data_Yost2019_Skin.tar.gz?rlkey=kgdgfppoizs1mbpa2fzeorlr6&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

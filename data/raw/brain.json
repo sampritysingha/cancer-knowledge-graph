@@ -1,0 +1,233 @@
+[
+  {
+    "id": "Choudhury2022_Brain",
+    "study_id_num": "20773",
+    "title": "Choudhury et al. 2022",
+    "cancer_type": "Brain",
+    "disease_subtype": "Meningioma",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2022,
+    "num_samples": 10,
+    "num_cells": 58843,
+    "paper_url": "https://www.nature.com/articles/s41588-022-01061-8",
+    "data_url": "https://www.dropbox.com/scl/fi/4y8x28n9v6y5bkss3mqgu/Data_Choudhury2022_Brain.tar.gz?rlkey=3jhc85s8p3tp5jatdrauh6ka7&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/bz4b9sosc4kkkw5xmsw8n/Meta-data_Choudhury2022_Brain.tar.gz?rlkey=2r6a5ul6g1yo6b4ffdx9njxpm&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Couturier2020_Brain",
+    "study_id_num": "20056",
+    "title": "Couturier et al. 2020",
+    "cancer_type": "Brain",
+    "disease_subtype": "GBM",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 29,
+    "num_cells": 100335,
+    "paper_url": "https://www.nature.com/articles/s41467-020-17186-5",
+    "data_url": "https://www.dropbox.com/scl/fi/49hfymw73eut0h45u6n1j/Data_Couturier2020_Brain.tar.gz?rlkey=7gksenf1sht7mkxfl98g0s9ia&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/0h5sk9ytkmgd6o9oxyzlx/Meta-data_Couturier2020_Brain.tar.gz?rlkey=oeoqx0sia7apy0ynb040dnya2&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": false,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Darmanis2017_Brain",
+    "study_id_num": "20058",
+    "title": "Darmanis et al. 2017",
+    "cancer_type": "Brain",
+    "disease_subtype": "GBM",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2017,
+    "num_samples": 4,
+    "num_cells": 3589,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S2211124717314626",
+    "data_url": "https://www.dropbox.com/scl/fi/lwc18a3683gk0b381a8ib/Data_Darmanis2017_Brain.tar.gz?rlkey=26z95w9ezdknit7brmpqs0ewh&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/26zoq5dp29ycq2rvb2urc/Meta-data_Darmanis2017_Brain.tar.gz?rlkey=dzwmsai149xcargl159bjeaab&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Filbin2018_Brain",
+    "study_id_num": "20063",
+    "title": "Filbin et al. 2018",
+    "cancer_type": "Brain",
+    "disease_subtype": "Pediatric H3-K27M mutant glioma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2018,
+    "num_samples": 7,
+    "num_cells": 2587,
+    "paper_url": "https://science.sciencemag.org/content/360/6386/331",
+    "data_url": "https://www.dropbox.com/scl/fi/qv4dfn364go7snxjd9e8q/Data_Filbin2018_Brain.tar.gz?rlkey=is8ljyd5rqnnq01f2x2u4bnri&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/dkl6tlgecpv274it0qa7i/Meta-data_Filbin2018_Brain.tar.gz?rlkey=ln104cq8inn9od3d4afdsv12t&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Gojo2020_Brain",
+    "study_id_num": "20070",
+    "title": "Gojo et al. 2020",
+    "cancer_type": "Brain",
+    "disease_subtype": "Pediatric ependymoma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2020,
+    "num_samples": 25,
+    "num_cells": 6739,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S1535610820303081",
+    "data_url": "https://www.dropbox.com/scl/fi/feacq5t81em3c13hue31p/Data_Gojo2020_Brain.tar.gz?rlkey=r0jgfnutl5qyo1lsp77hdxoy2&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/4r9on73stanfcktlf6fck/Meta-data_Gojo2020_Brain.tar.gz?rlkey=rwzcrphpb4bjbw563le9vvp4v&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Hovestadt2019_Brain",
+    "study_id_num": "20071",
+    "title": "Hovestadt et al. 2019",
+    "cancer_type": "Brain",
+    "disease_subtype": "Medulloblastoma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2019,
+    "num_samples": 36,
+    "num_cells": 8691,
+    "paper_url": "https://www.nature.com/articles/s41586-019-1434-6",
+    "data_url": "https://www.dropbox.com/scl/fi/ymvxdrtcq7vt6y5gan5y1/Data_Hovestadt2019_Brain.tar.gz?rlkey=la28fnrkrpq4l7nu9h6vd5k7b&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/sus44lm5b5z63q61bwknh/Meta-data_Hovestadt2019_Brain.tar.gz?rlkey=y7m7l8i0ugdpc1faxdg6y8blo&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": false,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Neftel2019_Brain",
+    "study_id_num": "20099",
+    "title": "Neftel et al. 2019",
+    "cancer_type": "Brain",
+    "disease_subtype": "GBM",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2019,
+    "num_samples": 38,
+    "num_cells": 24131,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S0092867419306877",
+    "data_url": "https://www.dropbox.com/scl/fi/xflvflx73kbug76u6a955/Data_Neftel2019_Brain.tar.gz?rlkey=o8yru9vryof2ndpa0old3rhn1&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/7zz1jyhah1a5teuvipmjc/Meta-data_Neftel2019_Brain.tar.gz?rlkey=jglw4f8t0l4wm2zj9y28ftp4m&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Tirosh2016_Brain",
+    "study_id_num": "20110",
+    "title": "Tirosh et al. 2016",
+    "cancer_type": "Brain",
+    "disease_subtype": "IDH-mutant oligodendroglioma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2016,
+    "num_samples": 6,
+    "num_cells": 4347,
+    "paper_url": "https://www.nature.com/articles/nature20123",
+    "data_url": "https://www.dropbox.com/scl/fi/uhtilmbeq2liwbe8yai1d/Data_Tirosh2016_Brain.tar.gz?rlkey=v5ees0ku3k48i0nqkquxuu5qu&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/gm20dz0gwmb9g1yzhf8r8/Meta-data_Tirosh2016_Brain.tar.gz?rlkey=g30xvst4u2tid8ufo14wp87zx&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Venteicher2017_Brain",
+    "study_id_num": "20112",
+    "title": "Venteicher et al. 2017",
+    "cancer_type": "Brain",
+    "disease_subtype": "IDH-mutant astrocytoma",
+    "technologies": [
+      "SmartSeq2"
+    ],
+    "year": 2017,
+    "num_samples": 10,
+    "num_cells": 6341,
+    "paper_url": "https://science.sciencemag.org/content/355/6332/eaai8478",
+    "data_url": "https://www.dropbox.com/scl/fi/cn07yybxnje6k4nh27nbe/Data_Venteicher2017_Brain.tar.gz?rlkey=4w75sdcj2mtyjm83h316x9rgs&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/stf00lhgiqzaxvz1di46m/Meta-data_Venteicher2017_Brain.tar.gz?rlkey=t271kjzaedtghxrfz5yauv0jj&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": false,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Wang2019_Brain",
+    "study_id_num": "20113",
+    "title": "Wang et al. 2019",
+    "cancer_type": "Brain",
+    "disease_subtype": "GBM",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 10,
+    "num_cells": 16317,
+    "paper_url": "https://cancerdiscovery.aacrjournals.org/content/9/12/1708.long",
+    "data_url": "https://www.dropbox.com/scl/fi/u7y3jo2jc1dlv4qsl1cc8/Data_Wang2019_Brain.tar.gz?rlkey=733ldgm8k5ztzfqbgdewlrynh&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/it3075pqkbco9ocrihmps/Meta-data_Wang2019_Brain.tar.gz?rlkey=pg8kco2i0o5huju9w1ypf45ta&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Yuan2018_Brain",
+    "study_id_num": "20119",
+    "title": "Yuan et al. 2018",
+    "cancer_type": "Brain",
+    "disease_subtype": "HGG",
+    "technologies": [
+      "Microwell array-based platform"
+    ],
+    "year": 2018,
+    "num_samples": 8,
+    "num_cells": 23793,
+    "paper_url": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-018-0567-9",
+    "data_url": "https://www.dropbox.com/scl/fi/wsyyrwxv3vtff25wtx6gz/Data_Yuan2018_Brain.tar.gz?rlkey=drj0tbov1yzg689rhauxj9pz7&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/9sz27wt3wglv5wpwjeta1/Meta-data_Yuan2018_Brain.tar.gz?rlkey=i3j1jexcffe1qsnrro3z0v2xx&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]

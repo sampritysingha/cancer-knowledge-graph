@@ -1,0 +1,149 @@
+[
+  {
+    "id": "Hwang2022_Pancreas",
+    "study_id_num": "20812",
+    "title": "Hwang et al. 2022",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2022,
+    "num_samples": 43,
+    "num_cells": 224988,
+    "paper_url": "https://www.nature.com/articles/s41588-022-01134-8",
+    "data_url": "https://www.dropbox.com/scl/fi/r8jwjwepft8j6smta7boc/Data_Hwang2022_Pancreas.tar.gz?rlkey=mkbspxoy3ouu2u4bruwtlxjyg&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/8gnxmcxza1gooh1lr6g7t/Meta-data_Hwang2022_Pancreas.tar.gz?rlkey=wsdtl1b529kkpoyv4259qme08&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Lin2020_Pancreas",
+    "study_id_num": "20089",
+    "title": "Lin et al. 2020",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 16,
+    "num_cells": 14926,
+    "paper_url": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-020-00776-9",
+    "data_url": "https://www.dropbox.com/scl/fi/2vla8ougqgjftuo97laqc/Data_Lin2020_Pancreas.tar.gz?rlkey=8w2esp4rsi48nbfjlt35vyrd1&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/m3j61hzdu43ecyjj3xq10/Meta-data_Lin2020_Pancreas.tar.gz?rlkey=6vgjr53hfr22tjfbeoe9nhv9e&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Moncada2020_Pancreas",
+    "study_id_num": "20096",
+    "title": "Moncada et al. 2020",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "inDrop"
+    ],
+    "year": 2020,
+    "num_samples": 2,
+    "num_cells": 3659,
+    "paper_url": "https://www.nature.com/articles/s41587-019-0392-8",
+    "data_url": "https://www.dropbox.com/scl/fi/t1gy3yff6u4gazex1zhuc/Data_Moncada2020_Pancreas.tar.gz?rlkey=q7u8g5n8fdrumqz72owvdwae0&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/p1rqerjwpjumd1148zwgf/Meta-data_Moncada2020_Pancreas.tar.gz?rlkey=8p2cvyolgyiakadfm3fjov5qu&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Peng2019_Pancreas",
+    "study_id_num": "20103",
+    "title": "Peng et al. 2019",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2019,
+    "num_samples": 16,
+    "num_cells": 27953,
+    "paper_url": "https://www.nature.com/articles/s41422-019-0195-y",
+    "data_url": "https://www.dropbox.com/scl/fi/q0skgmowh7ew27xy6fokj/Data_Peng2019_Pancreas.tar.gz?rlkey=sd8xw1o3zk7n7xz09dz5w6oip&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/gyozponuolhmxrb77wb4w/Meta-data_Peng2019_Pancreas.tar.gz?rlkey=5iy4yaoyt2q684v5w5as4xf0g&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Raghavan2021_Pancreas",
+    "study_id_num": "20848",
+    "title": "Raghavan et al. 2021",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "Seq-Well"
+    ],
+    "year": 2021,
+    "num_samples": 24,
+    "num_cells": 24412,
+    "paper_url": "https://www.cell.com/cell/fulltext/S0092-8674(21)01332-5",
+    "data_url": "https://www.dropbox.com/scl/fi/rmumjt61v4qwuzbpyk68a/Data_Raghavan2021_Pancreas.tar.gz?rlkey=p0rddwz3pjkeotnk5fjzyqqd2&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/uqpvxjjrrgh59marur8gc/Meta-data_Raghavan2021_Pancreas.tar.gz?rlkey=rgp58g3wbitcjagmh2mupiq2r&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Steele2020_Pancreas",
+    "study_id_num": "20108",
+    "title": "Steele et al. 2020",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 16,
+    "num_cells": 48570,
+    "paper_url": "https://www.nature.com/articles/s43018-020-00121-4",
+    "data_url": "https://www.dropbox.com/scl/fi/xnr7rs8t7edd5irc2uj66/Data_Steele2020_Pancreas.tar.gz?rlkey=ndndmzwyxf5roh1xxlprgw3mw&dl=1",
+    "metadata_url": "https://www.dropbox.com/scl/fi/cgazabp7ngivwl4s5grqk/Meta-data_Steele2020_Pancreas.tar.gz?rlkey=4oiwmdhw5y35w9fy1bvpbcsl3&dl=1",
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  },
+  {
+    "id": "Yue2020_Pancreas",
+    "study_id_num": "20120",
+    "title": "Yue et al. 2020",
+    "cancer_type": "Pancreas",
+    "disease_subtype": "PDAC",
+    "technologies": [
+      "10x"
+    ],
+    "year": 2020,
+    "num_samples": 15,
+    "num_cells": 33970,
+    "paper_url": "https://www.nature.com/articles/s41588-019-0566-9",
+    "data_url": null,
+    "metadata_url": null,
+    "has_cell_types": true,
+    "has_meta_programs": true,
+    "has_cnas": true,
+    "has_umap": true,
+    "has_cell_cycle": true
+  }
+]
